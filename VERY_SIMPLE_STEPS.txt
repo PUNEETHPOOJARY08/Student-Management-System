@@ -1,0 +1,93 @@
+========================================
+VERY SIMPLE STEPS TO START BACKEND
+========================================
+
+STEP 1: Open File Explorer
+---------------------------
+1. Press Windows Key + E
+2. Go to: C:\Users\HP\OneDrive\Desktop\StudentManagementSystem
+
+STEP 2: Find RUN.bat File
+--------------------------
+1. Look for a file named "RUN.bat"
+2. It should be in the main folder
+
+STEP 3: Double-Click RUN.bat
+-----------------------------
+1. Double-click on "RUN.bat"
+2. A black window (Command Prompt) will open
+3. Wait 1-2 minutes
+4. You will see: "Started StudentManagementSystemApplication"
+5. DO NOT CLOSE THIS WINDOW!
+
+STEP 4: Test if it Works
+-------------------------
+1. Open your web browser (Chrome, Edge, Firefox)
+2. Type in address bar: http://localhost:8080/api/students
+3. Press Enter
+4. You should see: [] (empty brackets)
+5. If you see this = BACKEND IS RUNNING! ✅
+
+STEP 5: Start Frontend (New Window)
+------------------------------------
+1. Open a NEW Command Prompt or PowerShell
+2. Type: cd C:\Users\HP\OneDrive\Desktop\StudentManagementSystem\frontend
+3. Press Enter
+4. Type: npm start
+5. Press Enter
+6. Wait for browser to open automatically
+
+========================================
+IF RUN.bat DOESN'T WORK
+========================================
+
+Try this instead:
+
+1. Open PowerShell (Press Windows Key, type "PowerShell", press Enter)
+
+2. Copy and paste these commands ONE BY ONE:
+
+   cd C:\Users\HP\OneDrive\Desktop\StudentManagementSystem
+
+   $env:JAVA_HOME = "C:\Program Files\Java\jdk-24"
+
+   .\mvnw.cmd spring-boot:run
+
+3. Wait for: "Started StudentManagementSystemApplication"
+
+4. Keep this window open!
+
+========================================
+COMMON PROBLEMS
+========================================
+
+Problem: "Cannot find RUN.bat"
+Solution: Make sure you're in the right folder:
+         C:\Users\HP\OneDrive\Desktop\StudentManagementSystem
+
+Problem: "Database connection failed"
+Solution: 
+1. Open: src/main/resources/application.properties
+2. Change line 7: password=root
+   To your actual MySQL password
+3. Save the file
+4. Try RUN.bat again
+
+Problem: "Port 8080 already in use"
+Solution: Close other programs, or restart computer
+
+Problem: Black window closes immediately
+Solution: 
+1. Open PowerShell instead
+2. Use the commands above
+3. You'll see the error message
+
+========================================
+NEED HELP?
+========================================
+
+Tell me:
+1. What happens when you double-click RUN.bat?
+2. Do you see any error message?
+3. What does the black window show?
+

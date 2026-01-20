@@ -1,0 +1,118 @@
+╔═══════════════════════════════════════════════════════════╗
+║   HOW TO START BACKEND - FOLLOW THESE EXACT STEPS        ║
+╚═══════════════════════════════════════════════════════════╝
+
+METHOD 1: EASIEST WAY (Just Double-Click!)
+═══════════════════════════════════════════
+
+1. Open File Explorer (Press Windows Key + E)
+
+2. Go to this folder:
+   C:\Users\HP\OneDrive\Desktop\StudentManagementSystem
+
+3. Find the file named: RUN.bat
+
+4. DOUBLE-CLICK on RUN.bat
+
+5. A black window will open - WAIT 1-2 MINUTES
+
+6. Look for this message:
+   "Started StudentManagementSystemApplication"
+
+7. ✅ SUCCESS! Backend is running!
+
+8. DO NOT CLOSE THE BLACK WINDOW!
+   (If you close it, backend stops)
+
+
+═══════════════════════════════════════════════════════════
+
+METHOD 2: If RUN.bat Doesn't Work
+═══════════════════════════════════════════════════════════
+
+1. Press Windows Key
+2. Type: PowerShell
+3. Press Enter
+
+4. Copy and paste this (then press Enter):
+   cd C:\Users\HP\OneDrive\Desktop\StudentManagementSystem
+
+5. Copy and paste this (then press Enter):
+   $env:JAVA_HOME = "C:\Program Files\Java\jdk-24"
+
+6. Copy and paste this (then press Enter):
+   .\mvnw.cmd spring-boot:run
+
+7. Wait 1-2 minutes
+8. Look for: "Started StudentManagementSystemApplication"
+9. ✅ Backend is running!
+
+
+═══════════════════════════════════════════════════════════
+
+HOW TO CHECK IF IT'S WORKING
+═══════════════════════════════════════════════════════════
+
+1. Open your web browser (Chrome, Edge, or Firefox)
+
+2. In the address bar, type:
+   http://localhost:8080/api/students
+
+3. Press Enter
+
+4. You should see: [] (empty brackets)
+
+5. If you see [] = ✅ BACKEND IS WORKING!
+
+6. If you see "This site can't be reached" = Backend not running
+
+
+═══════════════════════════════════════════════════════════
+
+WHAT TO DO IF YOU SEE ERRORS
+═══════════════════════════════════════════════════════════
+
+ERROR: "Database connection failed"
+────────────────────────────────────
+1. Open: src/main/resources/application.properties
+2. Find line 7: spring.datasource.password=root
+3. Change "root" to your actual MySQL password
+4. Save the file
+5. Try RUN.bat again
+
+
+ERROR: "Port 8080 already in use"
+──────────────────────────────────
+1. Close other programs
+2. Or restart your computer
+3. Try again
+
+
+ERROR: "Cannot find mvnw.cmd"
+──────────────────────────────
+1. Make sure you're in the right folder:
+   C:\Users\HP\OneDrive\Desktop\StudentManagementSystem
+2. Check if mvnw.cmd file exists in that folder
+
+
+ERROR: Black window closes immediately
+──────────────────────────────────────
+1. Open PowerShell instead
+2. Use Method 2 above
+3. You'll see the error message
+4. Share the error with me
+
+
+═══════════════════════════════════════════════════════════
+
+REMEMBER:
+═══════════════════════════════════════════════════════════
+
+✅ Backend must stay running (keep window open)
+✅ Test in browser: http://localhost:8080/api/students
+✅ If you see [] = It's working!
+✅ Then start frontend in a NEW window
+
+
+═══════════════════════════════════════════════════════════
+

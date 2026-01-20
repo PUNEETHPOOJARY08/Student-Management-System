@@ -1,0 +1,111 @@
+╔═══════════════════════════════════════════════════════════╗
+║           FIXING NETWORK ERROR - STEP BY STEP             ║
+╚═══════════════════════════════════════════════════════════╝
+
+I'VE RESTARTED THE BACKEND FOR YOU!
+═══════════════════════════════════════════════════════════
+
+A new backend window should have opened.
+
+
+STEP 1: CHECK BACKEND WINDOW
+═══════════════════════════════════════════════════════════
+
+Look for a window titled "Backend Server"
+
+In that window, wait 1-2 minutes and look for:
+"Started StudentManagementSystemApplication"
+
+If you see this = ✅ Backend is running!
+
+
+STEP 2: TEST BACKEND DIRECTLY
+═══════════════════════════════════════════════════════════
+
+1. Open your web browser
+2. Type: http://localhost:8080/api/students
+3. Press Enter
+4. You should see: [] (empty brackets)
+
+If you see [] = ✅ Backend is working!
+If you see "This site can't be reached" = Backend not ready yet
+
+
+STEP 3: WAIT FOR BACKEND TO START
+═══════════════════════════════════════════════════════════
+
+The backend takes 1-2 minutes to start.
+
+First time takes longer (downloading dependencies).
+
+Keep the backend window open and wait!
+
+
+STEP 4: START FRONTEND
+═══════════════════════════════════════════════════════════
+
+ONLY AFTER backend shows "Started StudentManagementSystemApplication":
+
+1. Open NEW PowerShell window
+2. Type: cd C:\Users\HP\OneDrive\Desktop\StudentManagementSystem\frontend
+3. Press Enter
+4. Type: npm start
+5. Press Enter
+6. Browser opens automatically
+
+
+STEP 5: TEST THE APPLICATION
+═══════════════════════════════════════════════════════════
+
+1. Browser opens at http://localhost:3000
+2. Click "Add New Student"
+3. Fill the form
+4. Click "Add Student"
+5. Should work now! ✅
+
+
+═══════════════════════════════════════════════════════════
+
+IF STILL GETTING NETWORK ERROR:
+═══════════════════════════════════════════════════════════
+
+1. Make sure backend window shows "Started..."
+2. Test http://localhost:8080/api/students in browser
+3. If backend works but frontend doesn't:
+   - Check frontend/src/services/api.js
+   - Make sure API_BASE_URL is: http://localhost:8080/api/students
+4. Restart frontend: Stop (Ctrl+C) and npm start again
+
+
+═══════════════════════════════════════════════════════════
+
+COMMON ISSUES:
+═══════════════════════════════════════════════════════════
+
+Issue: Backend window closes immediately
+Fix: Check for errors. Most likely MySQL password wrong.
+     Fix in application.properties
+
+Issue: Backend starts but frontend can't connect
+Fix: Make sure backend shows "Started..."
+     Wait 30 seconds after backend starts
+     Then start frontend
+
+Issue: Port 8080 already in use
+Fix: Close other programs or restart computer
+
+
+═══════════════════════════════════════════════════════════
+
+WHAT TO DO NOW:
+═══════════════════════════════════════════════════════════
+
+1. Check the backend window
+2. Wait for "Started StudentManagementSystemApplication"
+3. Test http://localhost:8080/api/students in browser
+4. If it works, start frontend
+5. If it doesn't work, tell me what error you see
+
+
+═══════════════════════════════════════════════════════════
+
